@@ -22,7 +22,7 @@ all the spiders extract the data from different websites.
 
 You can learn more about the spiders by going through the Scrapy Tutorial.
 
-# Running the spiders
+Running the spiders
 You can run a spider using the scrapy crawl command, such as:
 
 > scrapy crawl hype.py
